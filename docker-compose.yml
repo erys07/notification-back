@@ -1,0 +1,12 @@
+services:
+  backend:
+    build: .
+    container_name: notification-backend
+    ports:
+      - "8080:8080"
+    environment:
+      - RABBITMQ_URL=amqp://bjnuffmq:gj-YQIiEXyfxQxjsZtiYDKeXIT8ppUq7@jaragua-01.lmq.cloudamqp.com/bjnuffmq
+      - SERVER_PORT=8080
+      - DEV_NAME=erysdev
+    restart: unless-stopped
+
