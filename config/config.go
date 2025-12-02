@@ -14,7 +14,7 @@ type Config struct {
 func LoadConfig() *Config {
 	devName := os.Getenv("DEV_NAME")
 	if devName == "" {
-		devName = "erysdev"
+		devName = "erivaldo"
 	}
 
 	return &Config{
