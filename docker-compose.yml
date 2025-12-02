@@ -7,6 +7,6 @@ services:
     environment:
       - RABBITMQ_URL=amqp://bjnuffmq:gj-YQIiEXyfxQxjsZtiYDKeXIT8ppUq7@jaragua-01.lmq.cloudamqp.com/bjnuffmq
       - SERVER_PORT=8080
-      - DEV_NAME=erysdev
+      - DEV_NAME=erivaldo
     restart: unless-stopped
 
